@@ -1,4 +1,6 @@
-# face-recognition-demo
+﻿# face-recognition-demo
+
+**[Live demo](https://boburjon98.github.io/face-recognition-demo/)** · Webcam face landmarks
 
 Webcam face detection + 68-point landmarks with **face-api.js** (TinyFaceDetector).
 
