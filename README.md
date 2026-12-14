@@ -1,10 +1,16 @@
 # face-recognition-demo
 
-Browser face detection + landmarks with face-api.js (TinyFaceDetector).
+Webcam face detection + 68-point landmarks with **face-api.js** (TinyFaceDetector).
 
 ![preview](preview.png)
 
-Needs a camera and a local server (or HTTPS):
+## Features
+
+- Live bounding boxes + landmarks
+- On-device inference
+- MIT · GitHub Pages workflow
+
+Needs camera + localhost/HTTPS:
 
 ```bash
 python -m http.server 5173
